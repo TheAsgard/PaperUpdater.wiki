@@ -1,0 +1,1 @@
+[![The Asgard Discord](https://discordapp.com/api/guilds/646285836500860929/embed.png?style=banner3)](https://discord.gg/QXSGvGrzDj)
