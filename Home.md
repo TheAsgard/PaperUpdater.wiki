@@ -59,3 +59,5 @@ dependencies {
   implementation 'fun.asgard:PaperUpdater:1.0'
 }
 ```
+
+[**DOCUMENTATION** - ▶][docs-url]
