@@ -1,1 +1,1 @@
-### © 2020 - 2021 [**The Asgard**](https://asgard.fun/)
+### © 2020 - 2022  [**The Asgard**](https://asgard.fun/)
